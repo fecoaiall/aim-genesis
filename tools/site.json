@@ -12,7 +12,7 @@
     "hu": "Nyitófilm"
    },
    "html": {
-    "hu": "<p><b>AIM-GENESIS – a módszertan, amely módszertanokat gyárt.</b> A film közel három percben mondja el, mi ez a projekt, hogyan működik, mit bizonyított az első próbája, és mi a célja. A narráció Szauter Ferenc saját hangján szól.</p><p>A film után a <a href=\"#dashboard\">Dashboard</a> menüpontban nyitható meg a teljes, interaktív alapozó tanulmány.</p>"
+    "hu": "<p><b>AIM-GENESIS – a módszertan, amely módszertanokat gyárt.</b> A film közel három percben mondja el, mi ez a projekt, hogyan működik, mit bizonyított az első próbája, és mi a célja. A narráció Szauter Ferenc klónozott hangján szól.</p><p>A film után a <a href=\"#dashboard\">Dashboard</a> menüpontban nyitható meg a teljes, interaktív alapozó tanulmány.</p>"
    }
   },
   {
@@ -39,7 +39,7 @@
     "hu": "Mi változott?"
    },
    "html": {
-    "hu": "<p><b>2026-12-10 · 23:35</b> – Dashboard v1.1.5: a név rögzítve – „AIM-GENESIS – AI-alapú innovációs meta-módszertan” (AI-based Innovation Meta-methodology), kiejtése betűzve „éj-áj-em dzsenezisz”. A film változatlan; a narrációban a név kiejtésének cseréje folyamatban.</p><p><b>2026-12-10 · 21:45</b> – Az oldal első változata: narrált nyitófilm (1080p letölthető, 720p az oldalon), dashboard v1.1.4 (új 19. fejezet a filmről; a 18. fejezet a VIKRIT G1-csomaggal).</p>"
+    "hu": "<p><b>2026-12-11 · 00:55</b> – Új nyitófilm (2. változat): a név kiejtése „éj-áj-em dzsenezisz”, a zárópélda a drónraj és Győr digitális ikre; a teljes narráció új hangklónnal készült. Dashboard v1.1.6 (a 19. fejezet jelenetlistája frissítve).</p><p><b>2026-12-10 · 23:35</b> – Dashboard v1.1.5: a név rögzítve – „AIM-GENESIS – AI-alapú innovációs meta-módszertan” (AI-based Innovation Meta-methodology), kiejtése betűzve „éj-áj-em dzsenezisz”.</p><p><b>2026-12-10 · 21:45</b> – Az oldal első változata: narrált nyitófilm (1080p letölthető, 720p az oldalon), dashboard v1.1.4 (új 19. fejezet a filmről; a 18. fejezet a VIKRIT G1-csomaggal).</p>"
    }
   }
  ],
@@ -70,7 +70,7 @@
    "section": "dashboard",
    "view": true,
    "label": {
-    "hu": "AIM-GENESIS alapozó tanulmány – interaktív dashboard (v1.1.5)"
+    "hu": "AIM-GENESIS alapozó tanulmány – interaktív dashboard (v1.1.6)"
    }
   }
  ],
