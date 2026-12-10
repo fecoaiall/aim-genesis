@@ -30,7 +30,7 @@
     "hu": "Röviden"
    },
    "html": {
-    "hu": "<p><b>Mi ez?</b> AI-alapú innovációs meta-módszertan: rendszer, amellyel új módszertanok, eljárások és technológiák hozhatók létre – teljesen új alapokon (ex novo), meglévők kombinálásával (rekombináció) vagy továbbfejlesztésével (evolúció).</p><p><b>Hogyan működik?</b> Hét fázis (felderítés, dekonstrukció, generálás, szűrés, validáció, kodifikáció, tanulás) és három emberi kapu. A gép nagy számban generál és mér; a kapuknál ember dönt, és az újdonság pontszámát soha nem a gép adja.</p><p><b>Mit bizonyított eddig?</b> Az első próbán önmagán futott: 38 jelölt, 5 izolált bíráló, 190 bírálat, vak A/B-teszt. Megtalálta és kijavította két saját hibáját – így lett a v1.0-ból v1.1. Azt is megmutatta, hogy az önjavítás szerkezetileg óvatos, ezért kellenek külső horgonyok.</p><p><b>Mi következik?</b> A VIKRIT-pilot: páncélacél hegesztési varratok minősítése a Széchenyi István Egyetemen.</p>"
+    "hu": "<p><b>Mi ez?</b> AIM-GENESIS – AI-alapú innovációs meta-módszertan (<i>AI-based Innovation Meta-methodology</i>): rendszer, amellyel új módszertanok, eljárások és technológiák hozhatók létre – teljesen új alapokon (ex novo), meglévők kombinálásával (rekombináció) vagy továbbfejlesztésével (evolúció).</p><p><b>Hogyan működik?</b> Hét fázis (felderítés, dekonstrukció, generálás, szűrés, validáció, kodifikáció, tanulás) és három emberi kapu. A gép nagy számban generál és mér; a kapuknál ember dönt, és az újdonság pontszámát soha nem a gép adja.</p><p><b>Mit bizonyított eddig?</b> Az első próbán önmagán futott: 38 jelölt, 5 izolált bíráló, 190 bírálat, vak A/B-teszt. Megtalálta és kijavította két saját hibáját – így lett a v1.0-ból v1.1. Azt is megmutatta, hogy az önjavítás szerkezetileg óvatos, ezért kellenek külső horgonyok.</p><p><b>Mi következik?</b> A VIKRIT-pilot: páncélacél hegesztési varratok minősítése a Széchenyi István Egyetemen.</p>"
    }
   },
   {
@@ -39,7 +39,7 @@
     "hu": "Mi változott?"
    },
    "html": {
-    "hu": "<p><b>2026-12-10 · 21:45</b> – Az oldal első változata: narrált nyitófilm (1080p letölthető, 720p az oldalon), dashboard v1.1.4 (új 19. fejezet a filmről; a 18. fejezet a VIKRIT G1-csomaggal).</p>"
+    "hu": "<p><b>2026-12-10 · 23:35</b> – Dashboard v1.1.5: a név rögzítve – „AIM-GENESIS – AI-alapú innovációs meta-módszertan” (AI-based Innovation Meta-methodology), kiejtése betűzve „éj-áj-em dzsenezisz”. A film változatlan; a narrációban a név kiejtésének cseréje folyamatban.</p><p><b>2026-12-10 · 21:45</b> – Az oldal első változata: narrált nyitófilm (1080p letölthető, 720p az oldalon), dashboard v1.1.4 (új 19. fejezet a filmről; a 18. fejezet a VIKRIT G1-csomaggal).</p>"
    }
   }
  ],
@@ -70,7 +70,7 @@
    "section": "dashboard",
    "view": true,
    "label": {
-    "hu": "AIM-GENESIS alapozó tanulmány – interaktív dashboard (v1.1.4)"
+    "hu": "AIM-GENESIS alapozó tanulmány – interaktív dashboard (v1.1.5)"
    }
   }
  ],
