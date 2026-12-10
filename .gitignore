@@ -1,0 +1,5 @@
+# titkosítatlan forrás és jelszó soha nem kerül a repóba
+site_src/
+atadando_fajlok/
+*.part
+.env

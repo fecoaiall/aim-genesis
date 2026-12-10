@@ -1,0 +1,77 @@
+{
+ "title": {
+  "hu": "AIM-GENESIS"
+ },
+ "langs": [
+  "hu"
+ ],
+ "sections": [
+  {
+   "id": "film",
+   "title": {
+    "hu": "Nyitófilm"
+   },
+   "html": {
+    "hu": "<p><b>AIM-GENESIS – a módszertan, amely módszertanokat gyárt.</b> A film közel három percben mondja el, mi ez a projekt, hogyan működik, mit bizonyított az első próbája, és mi a célja. A narráció Szauter Ferenc saját hangján szól.</p><p>A film után a <a href=\"#dashboard\">Dashboard</a> menüpontban nyitható meg a teljes, interaktív alapozó tanulmány.</p>"
+   }
+  },
+  {
+   "id": "dashboard",
+   "title": {
+    "hu": "Dashboard"
+   },
+   "html": {
+    "hu": "<p>A teljes alapozó tanulmány interaktív dashboardként: 19 fejezet, köztük a rendszer működését bemutató interaktív ábra (14.), az eddigi út (15.), hét infografika a meta-validáció adataiból (16.), a v1.2 fejlesztési csomag (17.) és a VIKRIT-pilot G1-csomagja (18.). A „Megnyitás” új lapon nyitja meg; a dashboardban is van Mobilnézet, sötét téma és nyomtatás.</p>"
+   }
+  },
+  {
+   "id": "roviden",
+   "title": {
+    "hu": "Röviden"
+   },
+   "html": {
+    "hu": "<p><b>Mi ez?</b> AI-alapú innovációs meta-módszertan: rendszer, amellyel új módszertanok, eljárások és technológiák hozhatók létre – teljesen új alapokon (ex novo), meglévők kombinálásával (rekombináció) vagy továbbfejlesztésével (evolúció).</p><p><b>Hogyan működik?</b> Hét fázis (felderítés, dekonstrukció, generálás, szűrés, validáció, kodifikáció, tanulás) és három emberi kapu. A gép nagy számban generál és mér; a kapuknál ember dönt, és az újdonság pontszámát soha nem a gép adja.</p><p><b>Mit bizonyított eddig?</b> Az első próbán önmagán futott: 38 jelölt, 5 izolált bíráló, 190 bírálat, vak A/B-teszt. Megtalálta és kijavította két saját hibáját – így lett a v1.0-ból v1.1. Azt is megmutatta, hogy az önjavítás szerkezetileg óvatos, ezért kellenek külső horgonyok.</p><p><b>Mi következik?</b> A VIKRIT-pilot: páncélacél hegesztési varratok minősítése a Széchenyi István Egyetemen.</p>"
+   }
+  },
+  {
+   "id": "valtozas",
+   "title": {
+    "hu": "Mi változott?"
+   },
+   "html": {
+    "hu": "<p><b>2026-12-10 · 21:45</b> – Az oldal első változata: narrált nyitófilm (1080p letölthető, 720p az oldalon), dashboard v1.1.4 (új 19. fejezet a filmről; a 18. fejezet a VIKRIT G1-csomaggal).</p>"
+   }
+  }
+ ],
+ "assets": [
+  {
+   "id": "film720",
+   "glob": "AIM-GENESIS_nyitofilm_*_720p.mp4",
+   "mime": "video/mp4",
+   "section": "film",
+   "player": true,
+   "label": {
+    "hu": "Nyitófilm – 720p (az oldalon ez játszódik le)"
+   }
+  },
+  {
+   "id": "film1080",
+   "glob": "AIM-GENESIS_nyitofilm_*_1080p.mp4",
+   "mime": "video/mp4",
+   "section": "film",
+   "label": {
+    "hu": "Nyitófilm – 1080p (letöltéshez)"
+   }
+  },
+  {
+   "id": "dash",
+   "glob": "AIM-GENESIS_alapozo_tanulmany_*.html",
+   "mime": "text/html;charset=utf-8",
+   "section": "dashboard",
+   "view": true,
+   "label": {
+    "hu": "AIM-GENESIS alapozó tanulmány – interaktív dashboard (v1.1.4)"
+   }
+  }
+ ]
+}
